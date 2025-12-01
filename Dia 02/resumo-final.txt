@@ -1,0 +1,11 @@
+commit 54d406b7ef405dec7c587ef16915237c9ea43ddf (HEAD -> master)
+Author: Nilvan <nilvandevel@gmail.com>
+Date:   Mon Dec 1 10:59:23 2025 -0300
+
+    Adciona .gitignore
+
+commit 68cf406a0c58df6e440de8d5ff21d1815b07560b
+Author: Nilvan <nilvandevel@gmail.com>
+Date:   Mon Dec 1 10:56:17 2025 -0300
+
+    Atualiza documentação e código principal
