@@ -1,0 +1,89 @@
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        README.md
+        exercicio1.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git add README.md
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        exercicio1.txt
+
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git add exercicio1.txt
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   README.md
+        new file:   exercicio1.txt
+
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git commit -m "adiciona READMI inicial do projeto"
+[master (root-commit) 5ec3517] adiciona READMI inicial do projeto
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 README.md
+ create mode 100644 exercicio1.txt
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git log
+commit 5ec3517dd734612e277b05018e3c6c1a505f5743 (HEAD -> master)
+Author: unknown <nilvandevel@gmail.com>
+Date:   Mon Dec 1 09:35:21 2025 -0300
+
+    adiciona READMI inicial do projeto
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git show
+commit 5ec3517dd734612e277b05018e3c6c1a505f5743 (HEAD -> master)
+Author: unknown <nilvandevel@gmail.com>
+Date:   Mon Dec 1 09:35:21 2025 -0300
+
+    adiciona READMI inicial do projeto
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..e69de29
+diff --git a/exercicio1.txt b/exercicio1.txt
+new file mode 100644
+index 0000000..e69de29
+(END)
+ *  History restored 
+
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git add . 'arquivo1.txt arquivo2txt
+>> git add arquivo1.txt arquivo2.txt
+>> git status
+>> git commit -m "adciona arquivo1.txt arquivo2.txt"
+>> git log
+>> ^D^C
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git add arquivo1.txt arquivo2.txt
+        new file:   arquivo1.txt
+        new file:   arquivo2.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        estados-git.txt
+
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo> git add estados-git.txt
+PS C:\Users\nilvan\Documents\Modulo 1 Fundamentos de Desenvolvimento\Atividades\Dia 02\meu-primeiro-repo>
+
+
+
+                                                                                                          git status
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   arquivo1.txt
+        new file:   arquivo2.txt
+        new file:   estados-git.txt

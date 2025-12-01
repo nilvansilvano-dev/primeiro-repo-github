@@ -1,0 +1,56 @@
+git log
+ele mostra, uma lista dos commits em ordem cronológica reversa
+
+commit b0383c69ed7ca680e6c0135226788e4feade4c50 (HEAD -> master)
+Author: unknown <nilvandevel@gmail.com>
+Date:   Mon Dec 1 10:19:09 2025 -0300
+
+    adciona lsita de tarefas inicial
+
+commit f19e101b6f804af2af98bf580648a2302dfbd127
+Author: unknown <nilvandevel@gmail.com>
+Date:   Mon Dec 1 10:16:09 2025 -0300
+
+    adiciona lista de tarefas inicial
+
+git log --oneline
+Utilziado para exibir histórico de commits de foram resumida
+
+b0383c6 (HEAD -> master) adciona lsita de tarefas inicial
+f19e101 adiciona lista de tarefas inicial
+5ec3517 adiciona READMI inicial do projeto
+
+git log --oneline --graph
+Usado para exibir o histórico de commits do repositório
+
+* b0383c6 (HEAD -> master) adciona lsita de tarefas inicial
+* f19e101 adiciona lista de tarefas inicial
+* 5ec3517 adiciona READMI inicial do projeto
+
+git log -n2
+Últimos dois commits
+
+commit b0383c69ed7ca680e6c0135226788e4feade4c50 (HEAD -> master)
+Author: unknown <nilvandevel@gmail.com>
+Date:   Mon Dec 1 10:19:09 2025 -0300
+
+    adciona lsita de tarefas inicial
+
+commit f19e101b6f804af2af98bf580648a2302dfbd127
+Author: unknown <nilvandevel@gmail.com>
+Date:   Mon Dec 1 10:16:09 2025 -0300
+
+git log --author="Seu Nome"
+Visualisar os commits feitos por um author
+
+commit b0383c69ed7ca680e6c0135226788e4feade4c50 (HEAD -> master)
+Author: unknown <nilvandevel@gmail.com>
+Date:   Mon Dec 1 10:19:09 2025 -0300
+
+    adciona lsita de tarefas inicial
+
+commit f19e101b6f804af2af98bf580648a2302dfbd127
+Author: unknown <nilvandevel@gmail.com>
+Date:   Mon Dec 1 10:16:09 2025 -0300
+
+    adiciona lista de tarefas inicial
