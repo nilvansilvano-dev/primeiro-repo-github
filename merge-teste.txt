@@ -1,0 +1,90 @@
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (feature/menu)
+$ git switch main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git merge feature/menu
+Updating 954544a..42065bf
+Fast-forward
+ Dia 04/menu.txt | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 Dia 04/menu.txt
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git log
+commit 42065bf1782b315021a24d9e3096c11b6e66cbb0 (HEAD -> main, feature/menu)
+Author: Nilvan <nilvandevel@gmail.com>
+Date:   Tue Dec 2 10:35:53 2025 -0300
+
+    feat/nilvan-silvano:menu.txt
+
+commit 954544ac57d953c7e879bc66a7e7f174bce3b2fe (origin/main, origin/HEAD)
+Author: Nilvan Silvano <nilvandevel@gmail.com>
+Date:   Mon Dec 1 12:25:19 2025 -0300
+
+    mudança
+
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git log --oneline
+42065bf (HEAD -> main, feature/menu) feat/nilvan-silvano:menu.txt
+954544a (origin/main, origin/HEAD) mudança
+173e50f Adiciona arquivo criado no GitHub
+a1b76ba update
+7e39d75 resumo final
+54d406b Adciona .gitignore
+68cf406 Atualiza documentação e código principal
+73aa147 Adciona documentação do projeto
+b0383c6 adciona lsita de tarefas inicial
+f19e101 adiciona lista de tarefas inicial
+5ec3517 adiciona READMI inicial do projeto
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git log --graph
+* commit 42065bf1782b315021a24d9e3096c11b6e66cbb0 (HEAD -> main, feature/menu)
+| Author: Nilvan <nilvandevel@gmail.com>
+| Date:   Tue Dec 2 10:35:53 2025 -0300
+|
+|     feat/nilvan-silvano:menu.txt
+|
+* commit 954544ac57d953c7e879bc66a7e7f174bce3b2fe (origin/main, origin/HEAD)
+| Author: Nilvan Silvano <nilvandevel@gmail.com>
+| Date:   Mon Dec 1 12:25:19 2025 -0300
+|
+|     mudança
+|
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git branch -d feature/menu
+Deleted branch feature/menu (was 42065bf).
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git switch -c feature/calculadora
+Switched to a new branch 'feature/calculadora'
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (feature/calculadora)
+$ git add .
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (feature/calculadora)
+$ git commit -m " feat/nilvan-silvano:calc.txt"
+[feature/calculadora 540b573]  feat/nilvan-silvano:calc.txt
+ 2 files changed, 52 insertions(+)
+ create mode 100644 Dia 04/branches-teste.txt
+ create mode 100644 Dia 04/calc.txt
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (feature/calculadora)
+$ git switch main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git merge feature/calculadora
+Updating 42065bf..540b573
+Fast-forward
+ Dia 04/branches-teste.txt | 52 +++++++++++++++++++++++++++++++++++++++++++++++
+ Dia 04/calc.txt           |  0
+ 2 files changed, 52 insertions(+)
+ create mode 100644 Dia 04/branches-teste.txt
+ create mode 100644 Dia 04/calc.txt

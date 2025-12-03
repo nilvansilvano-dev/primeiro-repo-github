@@ -1,0 +1,32 @@
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git switch -c sprint
+Switched to a new branch 'sprint'
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (sprint)
+$ git switch main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 2 commits.
+  (use "git push" to publish your local commits)
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (main)
+$ git switch -c next
+Switched to a new branch 'next'
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (next)
+$ git switch sprint
+Switched to branch 'sprint'
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (sprint)
+$
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (sprint)
+$ git switch -c feature/login
+Switched to a new branch 'feature/login'
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (feature/login)
+$ git switch next
+Switched to branch 'next'
+
+nilvan@DESKTOP-BTMR512 MINGW64 ~/Documents/Modulo 1 Fundamentos de Desenvolvimento/Atividades/Dia 4/primeiro-repo-github (next)
+$ git merge feature/login
+Already up to date.
